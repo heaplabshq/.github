@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <rect width="1200" height="260" fill="#081524"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" fill="none" stroke="#2f5674" stroke-width="1"/>
+
+  <!-- faint grid -->
+  <g stroke="#8fb9d1" stroke-opacity="0.08">
+    <path d="M0 32H1200 M0 64H1200 M0 96H1200 M0 128H1200 M0 160H1200 M0 192H1200 M0 224H1200"/>
+    <path d="M32 0V260 M96 0V260 M160 0V260 M224 0V260 M288 0V260 M960 0V260 M1024 0V260 M1088 0V260 M1152 0V260"/>
+  </g>
+
+  <!-- logo mark -->
+  <g transform="translate(80,84)">
+    <rect x="0" y="66" width="72" height="18" fill="#d98e4a"/>
+    <rect x="12" y="42" width="48" height="18" fill="#d98e4a"/>
+    <rect x="24" y="18" width="24" height="18" fill="#d98e4a"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="190" y="126" font-family="Consolas, Menlo, Monaco, monospace" font-size="46" font-weight="700" fill="#f3f8fa" letter-spacing="2">HEAP LABS</text>
+
+  <!-- tagline -->
+  <text x="190" y="160" font-family="Consolas, Menlo, Monaco, monospace" font-size="17" fill="#b9d0de">Local-first developer &amp; creative tools</text>
+
+  <!-- product accent dots + labels -->
+  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="14" fill="#7a97a9">
+    <circle cx="196" cy="192" r="6" fill="#d98e4a"/>
+    <text x="210" y="197">code</text>
+
+    <circle cx="286" cy="192" r="6" fill="#e9a33c"/>
+    <text x="300" y="197">edit</text>
+
+    <circle cx="374" cy="192" r="6" fill="#6f6bf0"/>
+    <text x="388" y="197">chat</text>
+
+    <circle cx="464" cy="192" r="6" fill="#aa3bff"/>
+    <text x="478" y="197">kit</text>
+  </g>
+
+  <!-- domain, right aligned -->
+  <text x="1120" y="126" text-anchor="end" font-family="Consolas, Menlo, Monaco, monospace" font-size="20" fill="#e2a05f" font-weight="700">heaplabs.dev</text>
+  <text x="1120" y="152" text-anchor="end" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#7a97a9">4 independent apps · one principle</text>
+</svg>
