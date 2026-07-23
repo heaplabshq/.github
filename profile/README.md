@@ -23,7 +23,7 @@ An independent, bootstrapped studio building small, sharp tools around one idea:
 | | Product | What it does | Link |
 |:---:|---|---|---|
 | 🟧 | **[Heap Code](https://github.com/heaplabshq/heapcode)** | Model-agnostic AI coding assistant for VS Code — chat, completions, inline edit, and an autonomous agent, on any OpenAI-compatible API. | [code.heaplabs.dev](https://code.heaplabs.dev) |
-| 🟨 | **[heapedit](https://github.com/sid7631/heapedit)** | A serious image editor that lives in your browser — layers, masks, curves, and a full AI toolkit. Nothing is ever uploaded. | [edit.heaplabs.dev](https://edit.heaplabs.dev) |
+| 🟨 | **[heapedit](https://github.com/heaplabshq/heapedit)** | A serious image editor that lives in your browser — layers, masks, curves, and a full AI toolkit. Nothing is ever uploaded. | [edit.heaplabs.dev](https://edit.heaplabs.dev) |
 | 🟦 | **[Heap Chat](https://github.com/heaplabshq/heapchat)** | Local-first knowledge workspace — browse your files like a board, chat with a local AI that cites and self-verifies its answers. | [chat.heaplabs.dev](https://chat.heaplabs.dev) |
 | 🟪 | **[heapkit](https://github.com/heaplabshq/heapkit)** | Free, fast, browser-only dev tools — JSON, Base64, JWT, UUID, cron, YAML. Nothing you paste ever touches a server. | [kit.heaplabs.dev](https://kit.heaplabs.dev) |
 
